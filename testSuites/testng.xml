@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel = "tests" name="Suite">
+
+<listeners>
+<listener class-name="seleniumjava.TestComponents.Listeners"></listener>
+</listeners>
+
+
+
+  <test thread-count="5" name="Submit Order Test">
+    <classes>
+      <class name="seleniumjava.tests.SubmitOrderTest"/>
+    </classes>
+   </test>
+    
+  <test thread-count="5" name="Negative Test">
+    <classes>
+      <class name="seleniumjava.tests.NegativeTest"/>
+    </classes>
+    
+    
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
